@@ -1,0 +1,9 @@
+# Third-party acknowledgements
+
+EchoPair source code is MIT licensed. External components retain their own licenses.
+
+* [OpenAI Whisper](https://github.com/openai/whisper) and the [SYSTRAN small.en conversion](https://huggingface.co/Systran/faster-whisper-small.en) are MIT licensed. Copyright (c) 2022 OpenAI. The MIT permission and warranty terms in LICENSE also apply to the Whisper weights.
+* [Argos Translate English to Chinese 1.9](https://argos-net.com/v1/translate-en_zh-1_9.argosmodel) packages a model derived from OPUS-MT by Jörg Tiedemann and Santhosh Thottingal, “OPUS-MT — Building open translation services for the World”, EAMT 2020. [Original model](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). EchoPair uses the Argos conversion without modifying the weights, omitting its unused Stanza files. See models/mt/README.md.
+* [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [CTranslate2](https://github.com/OpenNMT/CTranslate2), [Silero VAD](https://github.com/snakers4/silero-vad), [ONNX Runtime](https://github.com/microsoft/onnxruntime), [SentencePiece](https://github.com/google/sentencepiece), [PyAV](https://pyav.org/), [sounddevice](https://python-sounddevice.readthedocs.io/) and [PortAudio](https://www.portaudio.com/) provide inference and audio support.
+* PyAV wheels include dynamic FFmpeg libraries. See [FFmpeg legal information](https://ffmpeg.org/legal.html) and [PyAV wheel builds](https://github.com/PyAV-Org/pyav-ffmpeg). Check corresponding source, codecs and redistribution requirements for your specific build before distributing binaries.
+* The portable build includes Python and Tcl/Tk. See [Python license](https://docs.python.org/3/license.html) and [Tcl/Tk license](https://www.tcl-lang.org/software/tcltk/license.html). See also the portable build's licenses directory.
